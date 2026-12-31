@@ -1,0 +1,10 @@
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyCoJruHONL46_WhZEzw0xgoptGkhFGkplU",
+  authDomain: "srmaikeke-global.firebaseapp.com",
+  projectId: "srmaikeke-global",
+  storageBucket: "srmaikeke-global.firebasestorage.app",
+  messagingSenderId: "232567189549",
+  appId: "1:232567189549:web:ce4942050946e9260648a4",
+  measurementId: "G-1Q032JYGJM"
+};
